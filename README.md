@@ -62,7 +62,7 @@
 - SQL-скрипт создания БД
 
 ## 6. Архитектура и структура проекта
-
+```text
 project/
 ├── frontend/                 # HTML
 ├── backend/                  # Исходный код
@@ -76,7 +76,7 @@ project/
 │       └── main-page.png
 ├── README.md
 └── .gitignore
-
+```
 
 
 ## 7. Установка и запуск
