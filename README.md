@@ -45,9 +45,6 @@
 - Форма бронирования
 - Панель администратора
 
-Главная страница:
-!Главная страница
-
 ## 5. База данных
 
 СУБД: PostgreSQL
@@ -65,20 +62,9 @@
 - SQL-скрипт создания БД
 
 ## 6. Архитектура и структура проекта
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/94856e49-3141-43e7-9cb8-6da62d08869e" />
 
-project/
-├── frontend/                 # HTML-страницы и стили
-├── backend/                  # Серверная часть
-├── database/                 # БД
-│   └── schema.sql            # SQL-скрипты
-├── docs/                     # Документация
-│   ├── database.md           # Описание БД
-│   ├── architecture.md       # Описание архитектуры
-│   ├── er-diagram.png        # Схема БД
-│   └── images/               # Скриншоты
-│       └── main-page.png
-├── README.md
-└── .gitignore
+
 
 ## 7. Установка и запуск
 
