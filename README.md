@@ -63,7 +63,19 @@
 
 ## 6. Архитектура и структура проекта
 
-
+project/
+├── frontend/                 # HTML
+├── backend/                  # Исходный код
+├── database/                 # БД
+│   └── schema.sql            # SQL-скрипты
+├── docs/                     # Документация
+│   ├── database.md           # Описание БД
+│   ├── architecture.md       # Описание архитектуры
+│   ├── er-diagram.png        # Схема БД
+│   └── images/               # Скриншоты
+│       └── main-page.png
+├── README.md
+└── .gitignore
 
 
 
