@@ -62,7 +62,7 @@
 - SQL-скрипт создания БД
 
 ## 6. Архитектура и структура проекта
-<img width="95" height="136" alt="image" src="https://github.com/user-attachments/assets/7227a080-fd94-4a80-add5-7a0952446d81" />
+
 
 
 
