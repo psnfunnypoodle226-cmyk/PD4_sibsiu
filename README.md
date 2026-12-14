@@ -89,12 +89,6 @@
 
 ![Панель управления](docs/images/admin.png)
 
-**Мобильная версия:**
-
-<p align="center">
-  <img src="docs/images/main-mobile.png" width="320" alt="Главная страница на телефоне">
-</p>
-
 ## 5. База данных
 
 **СУБД:** PostgreSQL 16
@@ -115,8 +109,6 @@
 **Документация:**
 
 - [Описание базы данных](docs/database.md)
-- [ER-диаграмма](docs/er-diagram.md)
-- [SQL-скрипт создания БД](database/schema.sql)
 
 ## 6. Архитектура и структура проекта
 
