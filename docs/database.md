@@ -1,9 +1,5 @@
 # База данных
 
-**СУБД:** PostgreSQL 16
-**Скрипт создания:** [`database/schema.sql`](../database/schema.sql)
-**ER-диаграмма:** [er-diagram.md](er-diagram.md)
-
 ## Таблицы
 
 ### category — категории каталога
