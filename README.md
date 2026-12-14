@@ -132,7 +132,7 @@ sport-rental/
 
 ## 7. Установка и запуск
 
-откройте `prototype/index.html` двойным щелчком.
+откройте https://silly-entremet-b22806.netlify.app/ .
 
 ## 8. Команда проекта
 
