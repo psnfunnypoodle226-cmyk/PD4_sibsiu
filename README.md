@@ -95,8 +95,6 @@
   <img src="docs/images/main-mobile.png" width="320" alt="Главная страница на телефоне">
 </p>
 
-Прототип можно опубликовать через GitHub Pages: Settings → Pages → Branch `main`, папка `/prototype`.
-
 ## 5. База данных
 
 **СУБД:** PostgreSQL 16
