@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Оформление заявки — ПрокатСпорт</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">П</span>
+      <span>ПрокатСпорт<small>Новокузнецк</small></span>
+    </a>
+    <nav class="nav">
+      <a href="catalog.html">Каталог</a>
+      <a href="contacts.html">Условия проката</a>
+      <a href="contacts.html">Залог и документы</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="header-right">
+      <div class="phone">+7 (3843) 45-12-30<small>ежедневно 9:00–21:00</small></div>
+      <a class="btn btn--ghost btn--sm" href="admin.html">Панель</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="page-head">
+    <div class="crumbs"><a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> / Заявка</div>
+    <h1>Оформление заявки</h1>
+    <p>Проверьте состав и даты. Итоговая сумма считается по числу суток аренды.</p>
+  </div>
+
+  <div class="booking">
+
+    <div>
+      <div class="panel" style="margin-bottom:20px">
+        <h2>Что в заявке</h2>
+        <div class="rows">
+          <div class="row">
+            <div>
+              <b>Лыжи беговые Fischer Adventure 60</b>
+              <small>Размер 175 см · 12.12.2026 – 14.12.2026 · 3 суток</small>
+            </div>
+            <div class="row-price">1 350 ₽<small>450 ₽ × 3</small></div>
+          </div>
+          <div class="row">
+            <div>
+              <b>Палки лыжные алюминиевые</b>
+              <small>Длина 130 см · 12.12.2026 – 14.12.2026 · 3 суток</small>
+            </div>
+            <div class="row-price">300 ₽<small>100 ₽ × 3</small></div>
+          </div>
+          <div class="row">
+            <div>
+              <b>Коньки фигурные Jackson Artiste</b>
+              <small>Размер 41 · свободны с 15.12 — даты нужно поменять</small>
+            </div>
+            <div class="row-price">—<small>занято</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Контакты для связи</h2>
+        <div class="field-row">
+          <label class="field"><span>Имя и фамилия</span><input type="text" value="Арман Степанян"></label>
+          <label class="field"><span>Телефон</span><input type="text" value="+7 (913) 214-08-77"></label>
+        </div>
+        <div class="field-row">
+          <label class="field"><span>Дата рождения</span><input type="text" value="14.03.2007"></label>
+          <label class="field"><span>Дата с</span><input type="text" value="12.12.2026"></label>
+        </div>
+        <label class="field"><span>Дата по</span><input type="text" value="14.12.2026"></label>
+        <label class="field"><span>Комментарий</span>
+          <textarea placeholder="Например: нужны ботинки 42 размера, заберу в субботу утром"></textarea>
+        </label>
+        <label class="check">
+          <input type="checkbox" checked>
+          <span>Согласен на обработку персональных данных и с условиями проката. Договор заключается по паспорту с 18 лет.</span>
+        </label>
+        <button class="btn btn--accent btn--block">Отправить заявку</button>
+        <p class="note" style="font-size:12px;color:#6C7C86;margin:10px 0 0">Номер заявки придёт на телефон в течение минуты. Оплата — в пункте при получении инвентаря.</p>
+      </div>
+    </div>
+
+    <aside>
+      <div class="panel">
+        <h2>Итого</h2>
+        <div class="sum"><span>Аренда, 3 суток</span><span>1 650 ₽</span></div>
+        <div class="sum"><span>Залог</span><span>3 500 ₽</span></div>
+        <div class="sum"><span>Доставка</span><span>нет</span></div>
+        <div class="sum sum--total"><span>К оплате в пункте</span><b>5 150 ₽</b></div>
+
+        <div class="notice">
+          Залог 3 500 ₽ возвращается при сдаче инвентаря. Позиция «Коньки» занята на выбранные даты и в сумму не входит.
+        </div>
+
+        <div style="margin-top:18px;font-size:13px;color:#6C7C86;line-height:1.5">
+          <b style="color:#0F1C24">Пункт проката</b><br>
+          Новокузнецк, ул. Кирова, 41<br>
+          ежедневно 9:00–21:00<br>
+          +7 (3843) 45-12-30
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:20px">
+        <h2 style="font-size:16px">Что будет дальше</h2>
+        <div style="font-size:14px;color:#6C7C86;line-height:1.6">
+          1. Администратор проверит наличие.<br>
+          2. Перезвонит и подтвердит бронь.<br>
+          3. Вещь будет ждать вас в пункте до 21:00 первого дня аренды.
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <b>ПрокатСпорт</b>
+        Пункт проката спортивных товаров.<br>Новокузнецк, ул. Кирова, 41.<br>Ежедневно 9:00–21:00.
+      </div>
+      <div>
+        <b>Каталог</b>
+        <a href="catalog.html">Лыжи</a><br>
+        <a href="catalog.html">Сноуборды</a><br>
+        <a href="catalog.html">Коньки</a><br>
+        <a href="catalog.html">Велосипеды</a>
+      </div>
+      <div>
+        <b>Клиенту</b>
+        <a href="contacts.html">Условия проката</a><br>
+        <a href="contacts.html">Залог и документы</a><br>
+        <a href="booking.html">Оставить заявку</a><br>
+        <a href="#">Статус заявки</a>
+      </div>
+      <div>
+        <b>Контакты</b>
+        +7 (3843) 45-12-30<br>
+        prokat@sport-nk.ru<br>
+        <a href="admin.html">Панель управления</a>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 ПрокатСпорт. Содержимое сайта 0+</span>
+      <span>Договор проката — с 18 лет, по паспорту</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

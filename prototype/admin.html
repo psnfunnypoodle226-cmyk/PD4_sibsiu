@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заявки — панель управления ПрокатСпорт</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="admin">
+
+  <aside class="side">
+    <div class="logo">
+      <span class="logo-mark">П</span>
+      <span>ПрокатСпорт<small>панель управления</small></span>
+    </div>
+    <nav>
+      <a class="on" href="admin.html">Заявки</a>
+      <a href="#">Каталог</a>
+      <a href="#">Отчёты</a>
+      <a href="#">Сотрудники</a>
+      <a href="index.html">На сайт →</a>
+    </nav>
+    <div class="who">
+      <b>Степанян А.Б.</b>
+      администратор
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <h1>Заявки</h1>
+      <button class="btn btn--accent btn--sm">+ Новая заявка</button>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><span>Новые</span><b>4</b><em>требуют подтверждения</em></div>
+      <div class="stat"><span>Подтверждено</span><b>9</b><span> на этой неделе</span></div>
+      <div class="stat"><span>На руках</span><b>17</b><span> единиц инвентаря</span></div>
+      <div class="stat"><span>Выручка за декабрь</span><b>48 900 ₽</b><em>+12 % к ноябрю</em></div>
+    </div>
+
+    <div class="tools">
+      <label class="field"><input type="text" placeholder="Поиск по фамилии или номеру"></label>
+      <label class="field" style="width:170px">
+        <select>
+          <option>Все статусы</option>
+          <option>Новые</option>
+          <option>Подтверждённые</option>
+          <option>Выданные</option>
+          <option>Возвращённые</option>
+          <option>Отменённые</option>
+        </select>
+      </label>
+      <label class="field" style="width:200px"><input type="text" value="12.12.2026 – 18.12.2026"></label>
+      <span class="spacer"></span>
+      <button class="btn btn--ghost btn--sm">Экспорт CSV</button>
+    </div>
+
+    <table class="table">
+      <thead>
+        <tr>
+          <th style="width:78px">№</th>
+          <th>Клиент</th>
+          <th>Инвентарь</th>
+          <th>Даты</th>
+          <th class="right">Аренда</th>
+          <th>Статус</th>
+          <th style="width:120px"></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="num">1042</td>
+          <td class="who-cell"><b>Степанова А.Б.</b><small>+7 (913) 214-08-77</small></td>
+          <td>Лыжи Fischer 175, палки 130</td>
+          <td class="num">12.12–14.12</td>
+          <td class="right">1 650 ₽</td>
+          <td><span class="badge badge--new"><i class="dot"></i>Новая</span></td>
+          <td><button class="btn btn--ghost btn--sm">Открыть</button></td>
+        </tr>
+        <tr>
+          <td class="num">1041</td>
+          <td class="who-cell"><b>Хлебников П.С.</b><small>+7 (905) 918-34-21</small></td>
+          <td>Сноуборд Burton 158</td>
+          <td class="num">12.12–15.12</td>
+          <td class="right">2 800 ₽</td>
+          <td><span class="badge badge--new"><i class="dot"></i>Новая</span></td>
+          <td><button class="btn btn--ghost btn--sm">Открыть</button></td>
+        </tr>
+        <tr>
+          <td class="num">1040</td>
+          <td class="who-cell"><b>Кузнецов Д.И.</b><small>+7 (923) 601-77-03</small></td>
+          <td>Коньки Jackson 41</td>
+          <td class="num">11.12–12.12</td>
+          <td class="right">600 ₽</td>
+          <td><span class="badge badge--ok"><i class="dot"></i>Подтверждена</span></td>
+          <td><button class="btn btn--ghost btn--sm">Открыть</button></td>
+        </tr>
+        <tr>
+          <td class="num">1039</td>
+          <td class="who-cell"><b>Группа «Каскад»</b><small>+7 (3843) 99-40-12 · 6 человек</small></td>
+          <td>Велосипеды Merida M ×3, L ×2</td>
+          <td class="num">10.12–13.12</td>
+          <td class="right">9 000 ₽</td>
+          <td><span class="badge badge--warn"><i class="dot"></i>Выдана</span></td>
+          <td><button class="btn btn--ghost btn--sm">Открыть</button></td>
+        </tr>
+        <tr>
+          <td class="num">1038</td>
+          <td class="who-cell"><b>Иванова М.С.</b><small>+7 (962) 330-19-88</small></td>
+          <td>Палатка Naturehike 3, спальник</td>
+          <td class="num">05.12–08.12</td>
+          <td class="right">1 950 ₽</td>
+          <td><span class="badge badge--done"><i class="dot"></i>Возвращена</span></td>
+          <td><button class="btn btn--ghost btn--sm">Открыть</button></td>
+        </tr>
+        <tr>
+          <td class="num">1037</td>
+          <td class="who-cell"><b>Петров А.А.</b><small>+7 (960) 812-45-06</small></td>
+          <td>Лыжи Fischer 185</td>
+          <td class="num">03.12–05.12</td>
+          <td class="right">1 350 ₽</td>
+          <td><span class="badge badge--done"><i class="dot"></i>Возвращена</span></td>
+          <td><button class="btn btn--ghost btn--sm">Открыть</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+</div>
+
+</body>
+</html>
