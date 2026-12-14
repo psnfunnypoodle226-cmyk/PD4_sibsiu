@@ -112,21 +112,6 @@
 | `booking` | Занятые периоды: диапазон дат по каждому экземпляру |
 | `employee` | Сотрудники: логин, хеш пароля, роль |
 
-Двойное бронирование запрещает сама база: ограничение стоит в схеме, код страницы в проверке не участвует.
-
-```sql
-CREATE TABLE booking (
-    id        serial PRIMARY KEY,
-    rental_id integer NOT NULL REFERENCES rental(id) ON DELETE CASCADE,
-    unit_id   integer NOT NULL REFERENCES unit(id),
-    period    daterange NOT NULL,
-    CONSTRAINT booking_no_overlap
-        EXCLUDE USING gist (unit_id WITH =, period WITH &&)
-);
-```
-
-Статусы заявки: `new` → `confirmed` → `issued` → `returned`. Из `new` и `confirmed` заявку можно отменить. Резерв в таблице `booking` появляется при подтверждении, поэтому заявка с сайта не занимает вещь сразу.
-
 **Документация:**
 
 - [Описание базы данных](docs/database.md)
