@@ -114,76 +114,25 @@
 
 ```text
 sport-rental/
-├── prototype/                # Макет интерфейса: HTML + CSS
-│   ├── index.html            # Главная
-│   ├── catalog.html          # Каталог
-│   ├── item.html             # Карточка позиции
-│   ├── booking.html          # Оформление заявки
-│   ├── contacts.html         # Условия проката и контакты
-│   ├── admin.html            # Панель управления
-│   └── style.css             # Общие стили, включая мобильные
-├── backend/                  # Серверная часть на PHP (в разработке)
-├── database/
-│   └── schema.sql            # Создание таблиц, типов, ограничений
+├── prototype/               # Макет интерфейса: HTML + CSS
+│   ├── index.html           # Главная
+│   ├── catalog.html         # Каталог
+│   ├── item.html            # Карточка позиции
+│   ├── booking.html         # Оформление заявки
+│   ├── contacts.html        # Условия проката и контакты
+│   ├── admin.html           # Панель управления
+│   └── style.css            # Общие стили, включая мобильные
 ├── docs/
-│   ├── database.md           # Описание таблиц и правил
-│   ├── er-diagram.md         # ER-диаграмма
-│   └── images/               # Скриншоты для README
-├── config.example.php        # Пример настроек подключения
+│   ├── database.md          # Описание таблиц и правил
+│   └── images/              # Скриншоты для README
 ├── README.md
-└── .gitignore
+└── Выбор и обоснование инструментов.md
 ```
 
 
 ## 7. Установка и запуск
 
-### Требования
-
-- PHP 8.1 и выше с расширениями `pdo_pgsql`, `pgsql`
-- PostgreSQL 16
-- pgAdmin 4 (для работы с базой)
-- Git
-
-### Установка
-
-1. Клонировать репозиторий:
-
-   ```bash
-   git clone https://github.com/username/sport-rental.git
-   cd sport-rental
-   ```
-
-2. Создать базу данных и применить схему:
-
-   ```bash
-   createdb prokat
-   psql -d prokat -f database/schema.sql
-   ```
-
-3. Скопировать пример конфигурации и указать свои данные подключения:
-
-   ```bash
-   cp config.example.php config.php
-   ```
-
-   ```php
-   <?php
-   return [
-       'dsn'  => 'pgsql:host=localhost;dbname=prokat',
-       'user' => 'postgres',
-       'pass' => 'пароль',
-   ];
-   ```
-
-4. Запустить встроенный сервер PHP из корня проекта:
-
-   ```bash
-   php -S localhost:8000
-   ```
-
-5. Открыть в браузере `http://localhost:8000`.
-
-Пока серверная часть не готова, интерфейс смотрится без PHP: откройте `prototype/index.html` двойным щелчком.
+откройте `prototype/index.html` двойным щелчком.
 
 ## 8. Команда проекта
 
